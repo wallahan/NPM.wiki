@@ -10,9 +10,16 @@
 ### package.json 기본 생성 방법
 
 1) 프로젝트 폴더에서 npm init 
- 
+<pre>
+<code>
+npm init
+</code>
+</pre>
+
 - 기본으로 입력해야하는 정보를 바꿀수있는데,
 enter를 치면 ()안에 자동으로 생성된 기본정보가 들어가게된다 
+
+<img src = "./images/setting.png></img>
 
 enter를 일단 치고 나중에 pakage.json파일에서 변경할수있으니
 enter를 치면 된다 
@@ -26,5 +33,8 @@ npm install npm --save
 </code>
 </pre>
 
-- install 모듈정보 : pakage.json > dependencies객체안
+
+- install 모듈정보 : package.json > dependencies객체안
+<img src = "./images/dependencies.png></img>
+
 
