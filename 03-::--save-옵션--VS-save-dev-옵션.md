@@ -38,7 +38,7 @@ npm install epxress --save-dev
 <br>
 
 ### 4) 활용에 무슨 차이가 있는가?
-- package.json 파일 dependencies 객체, devDependencies객체 둘중에 어디에 저장되느냐가 무슨 의미인가?
+- package.json 파일 dependencies 객체, devDependencies객체 <br> 둘중에 어디에 저장되느냐가 무슨 의미인가?
 
 <pre>
 <code>
