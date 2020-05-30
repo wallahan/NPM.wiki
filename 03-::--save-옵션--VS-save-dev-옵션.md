@@ -45,13 +45,13 @@ npm install epxress --save-dev
 npm install
 </code>
 </pre>
-- dependencies, devDependencies객체 안 모든 모듈을 설치한다. <br>
+=> 결과 : dependencies, devDependencies객체 안 모든 모듈을 설치한다. <br>
 
 <pre>
 <code>
 npm install --production
 </code>
 </pre>
-- devDependencies객체 안 모든 모듈은 설치하지않는다. <br>
- ( dependencies 객체안 모듈만 설치한다 )
+=> 결과 : devDependencies객체 안 모든 모듈은 설치하지않는다. <br>
+          ( dependencies 객체안 모듈만 설치한다 )
 
