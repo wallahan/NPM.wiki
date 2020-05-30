@@ -26,18 +26,5 @@ enter를 치면 ()안에 자동으로 생성된 기본정보가 들어가게된�
 나중에 pakage.json파일에서 변경할수있으니 enter를 치면 된다.
 
 ***
-***
-### --save 옵션 
-- 프로젝트 폴더내 모듈을 설치하는 방식
-<pre>
-<code>
-npm install npm --save
-</code>
-</pre>
 
-<br>
-- install 모듈정보 : package.json > dependencies객체안 <br>
-<img src = "https://github.com/wallahan/NPM/blob/master/images/dependencies.png"></img>
-
-***
 END
