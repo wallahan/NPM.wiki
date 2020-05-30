@@ -1,4 +1,4 @@
-### 1) --save 옵션 , --save-dev 옵션 차이
+### --save 옵션 , --save-dev 옵션 차이는 무엇일까?
 <pre>
 <code>
 npm install npm --save
@@ -9,7 +9,7 @@ npm install npm --save-dev
 ***
 ***
 
-### 2) 아무것도 쓰지않은것, --save는 동일하게 동작한다.
+### 1) 아무것도 쓰지않은것, --save는 동일하게 동작한다.
 <pre>
 <code>
 npm install express 
@@ -21,7 +21,7 @@ npm install epxress --save
 ***
 ***
 
-### 3) --save-dev은 devDependencies 객체안에 기록
+### 2) --save-dev은 devDependencies 객체안에 기록
 <pre>
 <code>
 npm install epxress --save-dev
@@ -32,12 +32,12 @@ npm install epxress --save-dev
 ***
 ***
 
-### 4) package-lock.json 에는 --save, --save-dev 동일하게 기록
+### 3) package-lock.json 에는 --save, --save-dev 동일하게 기록
 
 ***
 ***
 
-### 5) 활용에 무슨 차이가 있는가?
+### 4) 활용에 무슨 차이가 있는가?
 - package.json 파일 dependencies 객체, devDependencies객체 둘중에 어디에 저장되느냐가 무슨 의미인가?
 
 <pre>
