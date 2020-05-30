@@ -5,8 +5,6 @@
 
 * 구체적인 내용은 03. --save --save-dev 옵션 차이를 참고
 
-***
-***
 ### 2) package.json 기본 생성 방법
 
 1) 프로젝트 폴더에서 npm init 
