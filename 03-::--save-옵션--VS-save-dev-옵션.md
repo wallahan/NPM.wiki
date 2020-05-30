@@ -16,7 +16,7 @@ npm install express
 npm install epxress --save
 </code>
 </pre>
-- 위는 똑같이 package.json > dependencies객체안에 기록
+=> 결과 : 똑같이 package.json > dependencies객체안에 기록
 
 ***
 ***
@@ -46,7 +46,7 @@ npm install
 </code>
 </pre>
 => 결과 : dependencies, devDependencies객체 안 모든 모듈을 설치한다. <br>
-
+<br>
 <pre>
 <code>
 npm install --production
