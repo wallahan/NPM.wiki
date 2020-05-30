@@ -3,8 +3,8 @@
 
 - pakage.json을 참조해, nodejs에 필요한 모듈을 설치하게 된다. 
 
-* 구체적인 내용은 03. --save --save-dev 옵션 차이를 참고
-<br>
+* 구체적인 내용은 03. --save --save-dev 옵션 차이를 참고<br>
+
 ### 2) package.json 기본 생성 방법
 
 1) 프로젝트 폴더에서 npm init 
