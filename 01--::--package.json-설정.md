@@ -3,7 +3,7 @@
 
 - pakage.json을 참조해, nodejs에 필요한 모듈을 설치하게 된다. 
 
-* 구체적인 내용은 03) --save --save-dev 옵션 차이를 참고
+* 구체적인 내용은 03. --save --save-dev 옵션 차이를 참고
 
 ***
 ***
