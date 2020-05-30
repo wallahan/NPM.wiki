@@ -34,7 +34,7 @@ npm install npm --save
 </pre>
 
 
-- install 모듈정보 : package.json > dependencies객체안
+- install 모듈정보 : package.json > dependencies객체안 <br>
 ![Alt text](/images/dependencies.png) <br>
 
 
