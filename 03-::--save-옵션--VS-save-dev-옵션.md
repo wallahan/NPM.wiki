@@ -7,7 +7,7 @@ npm install npm --save-dev
 </pre>
 
 ***
-***
+<br>
 
 ### 1) 아무것도 쓰지않은것, --save는 동일하게 동작한다.
 <pre>
@@ -18,8 +18,8 @@ npm install epxress --save
 </pre>
 => 결과 : 똑같이 package.json > dependencies객체안에 기록
 
-***
-***
+<br>
+<br>
 
 ### 2) --save-dev은 devDependencies 객체안에 기록
 <pre>
@@ -29,13 +29,13 @@ npm install epxress --save-dev
 </pre>
 <img src = "https://github.com/wallahan/NPM/blob/master/images/dev.png"></img>
 
-***
-***
+<br>
+<br>
 
 ### 3) package-lock.json 에는 --save, --save-dev 동일하게 기록
 
-***
-***
+<br>
+<br>
 
 ### 4) 활용에 무슨 차이가 있는가?
 - package.json 파일 dependencies 객체, devDependencies객체 둘중에 어디에 저장되느냐가 무슨 의미인가?
