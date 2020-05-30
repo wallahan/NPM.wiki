@@ -1,6 +1,6 @@
 ### package.json 설정 필요성
 
-- pakage.json을 참조해, nodejs에 필요한 모듈을 설치하게되는데
+- pakage.json을 참조해, nodejs에 필요한 모듈을 설치하게되는데 <br>
 기본으로 하게되면 의도치않은 모듈들이 설치 될수있다. 
 
 * 프로젝트에 npm init를 하지않고, --save 옵션을 하면 
