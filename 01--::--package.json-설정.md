@@ -1,15 +1,13 @@
 ***
-### package.json 설정 필요성
+### 1) package.json 설정 필요성
 
-- pakage.json을 참조해, nodejs에 필요한 모듈을 설치하게되는데 <br>
-기본으로 하게되면 의도치않은 모듈들이 설치 될수있다. 
+- pakage.json을 참조해, nodejs에 필요한 모듈을 설치하게 된다. 
 
-* 프로젝트에 npm init를 하지않고, --save 옵션을 하면<br> 
-  불필요한 모듈이 없는 pakage.json 파일이 생성되지않는다.
+* 구체적인 내용은 03) --save --save-dev 옵션 차이를 참고
 
 ***
 ***
-### package.json 기본 생성 방법
+### 2) package.json 기본 생성 방법
 
 1) 프로젝트 폴더에서 npm init 
 <pre>
